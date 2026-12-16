@@ -3,28 +3,35 @@
   "kicker": "RECRUITING WIRE",
   "title": "Class Rankings \u00b7 2030 \u00b7 Week 5",
   "lede": "National recruiting class rankings. League schools are highlighted; arrows show movement since last week's post.",
-  "updated": "Dec 16, 2026 \u00b7 21:30 UTC",
-  "ts": 1797456615.6412933
+  "updated": "Dec 16, 2026 \u00b7 21:31 UTC",
+  "ts": 1797456672.150076
  },
  "recruiting/commit-board": {
   "kicker": "RECRUITING WIRE",
   "title": "Commit Board \u00b7 2030",
   "lede": "The national top 100: 37 committed, 37 of them to league schools, 63 still open.",
-  "updated": "Dec 16, 2026 \u00b7 21:30 UTC",
-  "ts": 1797456615.379425
+  "updated": "Dec 16, 2026 \u00b7 21:31 UTC",
+  "ts": 1797456672.0333
  },
  "recruiting/five-stars": {
   "kicker": "RECRUITING WIRE",
   "title": "5-Star Watch \u00b7 2030 \u00b7 Week 5",
   "lede": "Every five-star in the 2030 class: 18 committed, 14 still open.",
-  "updated": "Dec 16, 2026 \u00b7 21:30 UTC",
-  "ts": 1797456615.3604822
+  "updated": "Dec 16, 2026 \u00b7 21:31 UTC",
+  "ts": 1797456672.0155222
  },
  "recruiting/battles": {
   "kicker": "RECRUITING WIRE",
   "title": "Recruiting Battles \u00b7 2030 \u00b7 Week 5",
   "lede": "124 recruits with two or more league schools in the hunt. 'Battle' is the game's own final stage; Top 3 and Top 5 are close behind.",
-  "updated": "Dec 16, 2026 \u00b7 21:30 UTC",
-  "ts": 1797456615.371083
+  "updated": "Dec 16, 2026 \u00b7 21:31 UTC",
+  "ts": 1797456672.0258472
+ },
+ "pickem/lines-2030-w6": {
+  "kicker": "PARLAY PETE'S SPORTSBOOK",
+  "title": "Pete's Lines \u00b7 2030 \u00b7 Week 5",
+  "lede": "Every head-to-head on the board this week. Game of the Week is highlighted.",
+  "updated": "Dec 16, 2026 \u00b7 21:37 UTC",
+  "ts": 1797457043.0442894
  }
 }
