@@ -3,29 +3,29 @@
   "kicker": "RECRUITING WIRE",
   "title": "Class Rankings \u00b7 2030 \u00b7 Week 5",
   "lede": "National recruiting class rankings. League schools are highlighted; arrows show movement since last week's post.",
-  "updated": "Dec 16, 2026 \u00b7 21:31 UTC",
-  "ts": 1797456672.150076
+  "updated": "Dec 16, 2026 \u00b7 22:21 UTC",
+  "ts": 1797459697.8085768
  },
  "recruiting/commit-board": {
   "kicker": "RECRUITING WIRE",
   "title": "Commit Board \u00b7 2030",
   "lede": "The national top 100: 37 committed, 37 of them to league schools, 63 still open.",
-  "updated": "Dec 16, 2026 \u00b7 21:31 UTC",
-  "ts": 1797456672.0333
+  "updated": "Dec 16, 2026 \u00b7 22:21 UTC",
+  "ts": 1797459702.985994
  },
  "recruiting/five-stars": {
   "kicker": "RECRUITING WIRE",
   "title": "5-Star Watch \u00b7 2030 \u00b7 Week 5",
   "lede": "Every five-star in the 2030 class: 18 committed, 14 still open.",
-  "updated": "Dec 16, 2026 \u00b7 21:31 UTC",
-  "ts": 1797456672.0155222
+  "updated": "Dec 16, 2026 \u00b7 22:21 UTC",
+  "ts": 1797459692.7019086
  },
  "recruiting/battles": {
   "kicker": "RECRUITING WIRE",
   "title": "Recruiting Battles \u00b7 2030 \u00b7 Week 5",
   "lede": "124 recruits with two or more league schools in the hunt. 'Battle' is the game's own final stage; Top 3 and Top 5 are close behind.",
-  "updated": "Dec 16, 2026 \u00b7 21:31 UTC",
-  "ts": 1797456672.0258472
+  "updated": "Dec 16, 2026 \u00b7 22:21 UTC",
+  "ts": 1797459688.199029
  },
  "pickem/lines-2030-w6": {
   "kicker": "PARLAY PETE'S SPORTSBOOK",
@@ -45,7 +45,28 @@
   "kicker": "H2H BREAKDOWN",
   "title": "Week Breakdown \u00b7 2030 \u00b7 Week 5",
   "lede": "Every head-to-head this week: ranks, coach series, streaks and Pete's line. Series records count games since the RSL Media Network started tracking (2030).",
-  "updated": "Dec 16, 2026 \u00b7 21:49 UTC",
-  "ts": 1797457778.6984112
+  "updated": "Dec 16, 2026 \u00b7 22:21 UTC",
+  "ts": 1797459709.098552
+ },
+ "desk/top25-2030-w6": {
+  "kicker": "RSL DESK",
+  "title": "RSL Top 25 \u00b7 2030 \u00b7 Week 5",
+  "lede": "League schools highlighted.",
+  "updated": "Dec 16, 2026 \u00b7 22:20 UTC",
+  "ts": 1797459659.438159
+ },
+ "desk/power-2030-w6": {
+  "kicker": "RSL DESK",
+  "title": "Coach Power Rankings \u00b7 2030 \u00b7 Week 5",
+  "lede": "Every league coach, ranked on win rate, poll rank and roster strength.",
+  "updated": "Dec 16, 2026 \u00b7 22:21 UTC",
+  "ts": 1797459672.7701066
+ },
+ "desk/heisman-2030-w6": {
+  "kicker": "RSL DESK",
+  "title": "Heisman Watch \u00b7 2030 \u00b7 Week 5",
+  "lede": "",
+  "updated": "Dec 16, 2026 \u00b7 22:21 UTC",
+  "ts": 1797459677.8481672
  }
 }
