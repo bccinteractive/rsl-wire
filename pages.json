@@ -208,5 +208,180 @@
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
   "updated": "Dec 17, 2026 \u00b7 20:47 UTC",
   "ts": 1797540420.7433722
+ },
+ "history/cfb25-season-12": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 12: Virginia Tech Wins It All",
+  "lede": "Houston, TX - NRG Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540930.0719388
+ },
+ "history/cfb27-season-2": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB27",
+  "title": "Season 2: Ohio State Wins It All",
+  "lede": "New Orleans, LA - Caesars Superdome",
+  "updated": "Dec 17, 2026 \u00b7 20:56 UTC",
+  "ts": 1797540970.9226048
+ },
+ "history/index": {
+  "kicker": "LEAGUE HISTORY",
+  "title": "RSL League History",
+  "lede": "Every playoff bracket since CFB25. Most titles: Virginia Tech 6, Tennessee 3, Oregon 3, Florida 2, Oklahoma 2.",
+  "updated": "Dec 17, 2026 \u00b7 20:56 UTC",
+  "ts": 1797540974.934136
+ },
+ "history/cfb25-season-2": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 2: Florida Wins It All",
+  "lede": "Miami, FL - Hard Rock Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:54 UTC",
+  "ts": 1797540897.7833865
+ },
+ "history/cfb25-season-3": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 3: Florida Wins It All",
+  "lede": "Inglewood, CA - SoFi Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540900.8212197
+ },
+ "history/cfb25-season-4": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 4: Oklahoma Wins It All",
+  "lede": "Houston, TX - NRG Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540904.2431567
+ },
+ "history/cfb25-season-5": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 5: Virginia Tech Wins It All",
+  "lede": "Arlington, TX - AT&T Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540907.3999505
+ },
+ "history/cfb25-season-6": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 6: Virginia Tech Wins It All",
+  "lede": "Glendale, AZ - State Farm Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540910.8347309
+ },
+ "history/cfb25-season-7": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 7: Virginia Tech Wins It All",
+  "lede": "Tampa, FL - Raymond James Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540914.0664086
+ },
+ "history/cfb25-season-8": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 8: Tennessee Wins It All",
+  "lede": "Indianapolis, IN - Lucas Oil Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540917.2669673
+ },
+ "history/cfb25-season-9": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 9: Virginia Tech Wins It All",
+  "lede": "Atlanta, GA - Mercedes-Benz Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540920.6621687
+ },
+ "history/cfb25-season-10": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 10: Virginia Tech Wins It All",
+  "lede": "Miami, FL - Hard Rock Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540923.8372974
+ },
+ "history/cfb25-season-11": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 11: Tennessee Wins It All",
+  "lede": "Inglewood, CA - SoFi Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540926.9330359
+ },
+ "history/cfb25-season-13": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB25",
+  "title": "Season 13: Tennessee Wins It All",
+  "lede": "Arlington, TX - AT&T Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540933.396523
+ },
+ "history/cfb26-season-1": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB26",
+  "title": "Season 1: Georgia Wins It All",
+  "lede": "Miami, FL - Hard Rock Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540937.0029726
+ },
+ "history/cfb26-season-2": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB26",
+  "title": "Season 2: Texas A&M Wins It All",
+  "lede": "Las Vegas, NV - UNLV",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540940.4353733
+ },
+ "history/cfb26-season-3": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB26",
+  "title": "Season 3: Texas A&M Wins It All",
+  "lede": "New Orleans, LA - Caesars Superdome",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540944.1734118
+ },
+ "history/cfb26-reboot-season-1": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB26",
+  "title": "Reboot Season 1: Oregon Wins It All",
+  "lede": "Miami, FL - Hard Rock Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540947.2693584
+ },
+ "history/cfb26-reboot-season-2": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB26",
+  "title": "Reboot Season 2: Michigan Wins It All",
+  "lede": "Las Vegas, NV - UNLV",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540950.6768653
+ },
+ "history/cfb26-reboot-season-3": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB26",
+  "title": "Reboot Season 3: Oklahoma Wins It All",
+  "lede": "New Orleans, LA - Caesars Superdome",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540953.9570198
+ },
+ "history/cfb26-reboot-season-4": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB26",
+  "title": "Reboot Season 4: Oregon Wins It All",
+  "lede": "Tampa, FL - Raymond James Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:55 UTC",
+  "ts": 1797540957.2278075
+ },
+ "history/cfb26-reboot-season-5": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB26",
+  "title": "Reboot Season 5: Georgia Wins It All",
+  "lede": "Miami, FL - Hard Rock Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:56 UTC",
+  "ts": 1797540960.2831378
+ },
+ "history/cfb26-reboot-season-8": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB26",
+  "title": "Reboot Season 8: Oregon Wins It All",
+  "lede": "Inglewood, CA - SoFi Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:56 UTC",
+  "ts": 1797540963.7619364
+ },
+ "history/cfb27-season-1": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB27",
+  "title": "Season 1: LSU Wins It All",
+  "lede": "Las Vegas, NV - UNLV",
+  "updated": "Dec 17, 2026 \u00b7 20:56 UTC",
+  "ts": 1797540967.073219
+ },
+ "history/cfb27-season-3": {
+  "kicker": "LEAGUE HISTORY \u00b7 CFB27",
+  "title": "Season 3: Notre Dame Wins It All",
+  "lede": "Tampa, FL - Raymond James Stadium",
+  "updated": "Dec 17, 2026 \u00b7 20:56 UTC",
+  "ts": 1797540973.868919
  }
 }
