@@ -9,16 +9,16 @@
  "recruiting/commit-board": {
   "kicker": "RECRUITING WIRE",
   "title": "Commit Board \u00b7 2030",
-  "lede": "The national top 100: 37 committed, 37 of them to league schools, 63 still open.",
-  "updated": "Dec 16, 2026 \u00b7 22:22 UTC",
-  "ts": 1797459748.30283
+  "lede": "The national top 100: 52 committed, 52 of them to league schools, 48 still open.",
+  "updated": "Dec 17, 2026 \u00b7 23:13 UTC",
+  "ts": 1797549187.4918056
  },
  "recruiting/five-stars": {
   "kicker": "RECRUITING WIRE",
-  "title": "5-Star Watch \u00b7 2030 \u00b7 Week 5",
-  "lede": "Every five-star in the 2030 class: 18 committed, 14 still open.",
-  "updated": "Dec 16, 2026 \u00b7 22:22 UTC",
-  "ts": 1797459743.190629
+  "title": "5-Star Watch \u00b7 2030 \u00b7 Week 6",
+  "lede": "Every five-star in the 2030 class: 27 committed, 5 still open.",
+  "updated": "Dec 17, 2026 \u00b7 23:13 UTC",
+  "ts": 1797549181.3702743
  },
  "recruiting/battles": {
   "kicker": "RECRUITING WIRE",
@@ -197,17 +197,17 @@
  },
  "report/2030-w6": {
   "kicker": "THE RSL REPORT",
-  "title": "The RSL Report \u00b7 2030 \u00b7 Week 5",
-  "lede": "The week's biggest headlines. Tap any story for the full page.",
-  "updated": "Dec 17, 2026 \u00b7 20:46 UTC",
-  "ts": 1797540408.8932214
+  "title": "The RSL Report \u00b7 2030 \u00b7 Week 5 in Review",
+  "lede": "Last week's biggest headlines. Tap any story for the full page. The week ahead lives in H2H Previews.",
+  "updated": "Dec 17, 2026 \u00b7 23:13 UTC",
+  "ts": 1797549201.6791492
  },
  "records/record-book": {
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 17, 2026 \u00b7 20:47 UTC",
-  "ts": 1797540420.7433722
+  "updated": "Dec 17, 2026 \u00b7 23:13 UTC",
+  "ts": 1797549193.0759037
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -383,5 +383,33 @@
   "lede": "Tampa, FL - Raymond James Stadium",
   "updated": "Dec 17, 2026 \u00b7 20:56 UTC",
   "ts": 1797540973.868919
+ },
+ "recaps/2030/830865500": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 5",
+  "title": "No. 18 Nebraska Outlasts No. 16 Indiana in a Week 5 Aerial Show",
+  "lede": "Nebraska 34, Indiana 26 \u00b7 TeeWhy over jules",
+  "updated": "Dec 17, 2026 \u00b7 23:12 UTC",
+  "ts": 1797549134.1241007
+ },
+ "desk/top25-2030-w7": {
+  "kicker": "RSL REPORT",
+  "title": "RSL Top 25 \u00b7 2030 \u00b7 Week 6",
+  "lede": "League schools highlighted.",
+  "updated": "Dec 17, 2026 \u00b7 23:12 UTC",
+  "ts": 1797549135.4371474
+ },
+ "pickem/lines-2030-w7": {
+  "kicker": "PARLAY PETE'S SPORTSBOOK",
+  "title": "Pete's Lines \u00b7 2030 \u00b7 Week 6",
+  "lede": "Every head-to-head on the board this week. Game of the Week is highlighted.",
+  "updated": "Dec 17, 2026 \u00b7 23:12 UTC",
+  "ts": 1797549155.0067856
+ },
+ "previews/2030-w7": {
+  "kicker": "H2H BREAKDOWN",
+  "title": "Week Breakdown \u00b7 2030 \u00b7 Week 6",
+  "lede": "Every head-to-head this week: ranks, coach series, streaks and Pete's line. Series records count games since the RSL Media Network started tracking (2030).",
+  "updated": "Dec 17, 2026 \u00b7 23:12 UTC",
+  "ts": 1797549177.1923842
  }
 }
