@@ -49,11 +49,11 @@
   "ts": 1797459709.098552
  },
  "desk/top25-2030-w6": {
-  "kicker": "RSL DESK",
+  "kicker": "RSL REPORT",
   "title": "RSL Top 25 \u00b7 2030 \u00b7 Week 5",
   "lede": "League schools highlighted.",
-  "updated": "Dec 16, 2026 \u00b7 22:20 UTC",
-  "ts": 1797459659.438159
+  "updated": "Dec 17, 2026 \u00b7 20:46 UTC",
+  "ts": 1797540400.597181
  },
  "desk/power-2030-w6": {
   "kicker": "RSL DESK",
@@ -194,5 +194,19 @@
   "lede": "USC 23, Arizona State 20 \u00b7 Quan over Jefe",
   "updated": "Dec 17, 2026 \u00b7 10:30 UTC",
   "ts": 1797503425.2425525
+ },
+ "report/2030-w6": {
+  "kicker": "THE RSL REPORT",
+  "title": "The RSL Report \u00b7 2030 \u00b7 Week 5",
+  "lede": "The week's biggest headlines. Tap any story for the full page.",
+  "updated": "Dec 17, 2026 \u00b7 20:46 UTC",
+  "ts": 1797540408.8932214
+ },
+ "records/record-book": {
+  "kicker": "RECORD BOOK",
+  "title": "The RSL Record Book",
+  "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
+  "updated": "Dec 17, 2026 \u00b7 20:47 UTC",
+  "ts": 1797540420.7433722
  }
 }
