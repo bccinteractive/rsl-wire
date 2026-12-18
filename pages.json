@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 18, 2026 \u00b7 13:20 UTC",
-  "ts": 1797600033.2773347
+  "updated": "Dec 18, 2026 \u00b7 18:46 UTC",
+  "ts": 1797619573.3959513
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -421,9 +421,23 @@
  },
  "recaps/2030/830865722": {
   "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 6",
-  "title": "Washington Buries Clemson Under a Second-Quarter Avalanche, 38-10",
-  "lede": "Washington 38, Clemson 10 \u00b7 du2ecetrey over Tribalfever8213",
-  "updated": "Dec 18, 2026 \u00b7 18:23 UTC",
-  "ts": 1797618181.1389053
+  "title": "Duece Puts Clemson in the Mud, 38-10",
+  "lede": "Washington 38, Clemson 10 \u00b7 duece over Sergio",
+  "updated": "Dec 18, 2026 \u00b7 18:46 UTC",
+  "ts": 1797619563.1537454
+ },
+ "recaps/2030/830865689": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 6",
+  "title": "Hart Throws Four Picks, Hoosiers Still Outlast Auburn 34-28",
+  "lede": "Indiana 34, Auburn 28 \u00b7 jules over russ",
+  "updated": "Dec 18, 2026 \u00b7 18:45 UTC",
+  "ts": 1797619553.4857664
+ },
+ "recaps/2030/830865923": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 6",
+  "title": "USC Buries No. 9 Mississippi State Behind Hamm's Arm and Weaver's Legs",
+  "lede": "USC 41, Mississippi State 23 \u00b7 Quan over Potts",
+  "updated": "Dec 18, 2026 \u00b7 18:46 UTC",
+  "ts": 1797619571.9966862
  }
 }
