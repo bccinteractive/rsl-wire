@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 18, 2026 \u00b7 18:46 UTC",
-  "ts": 1797619573.3959513
+  "updated": "Dec 19, 2026 \u00b7 07:48 UTC",
+  "ts": 1797666497.5733497
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -446,5 +446,12 @@
   "lede": "2030 \u00b7 Weeks 0-6 \u00b7 by Marcus Steele",
   "updated": "Dec 18, 2026 \u00b7 19:42 UTC",
   "ts": 1797622962.6318855
+ },
+ "recaps/2030/830865573": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 6",
+  "title": "No. 7 Georgia Survives Oklahoma's Air Raid Despite Three Picks of Its Own",
+  "lede": "Georgia 21, Oklahoma 14 \u00b7 Ford over Saahh",
+  "updated": "Dec 19, 2026 \u00b7 07:48 UTC",
+  "ts": 1797666495.8493817
  }
 }
