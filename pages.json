@@ -9,9 +9,9 @@
  "recruiting/commit-board": {
   "kicker": "RECRUITING WIRE",
   "title": "Commit Board \u00b7 2030",
-  "lede": "The national top 100: 52 committed, 52 of them to league schools, 48 still open.",
-  "updated": "Dec 17, 2026 \u00b7 23:13 UTC",
-  "ts": 1797549187.4918056
+  "lede": "The national top 100: 59 committed, 58 of them to league schools, 41 still open.",
+  "updated": "Dec 19, 2026 \u00b7 16:03 UTC",
+  "ts": 1797696203.7883034
  },
  "recruiting/five-stars": {
   "kicker": "RECRUITING WIRE",
@@ -22,10 +22,10 @@
  },
  "recruiting/battles": {
   "kicker": "RECRUITING WIRE",
-  "title": "Recruiting Battles \u00b7 2030 \u00b7 Week 5",
-  "lede": "124 recruits with two or more league schools in the hunt. 'Battle' is the game's own final stage; Top 3 and Top 5 are close behind.",
-  "updated": "Dec 16, 2026 \u00b7 22:21 UTC",
-  "ts": 1797459688.199029
+  "title": "Recruiting Battles \u00b7 2030 \u00b7 Week 7",
+  "lede": "90 recruits with two or more league schools in the hunt. 'Battle' is the game's own final stage; Top 3 and Top 5 are close behind.",
+  "updated": "Dec 19, 2026 \u00b7 16:03 UTC",
+  "ts": 1797696197.9748807
  },
  "pickem/lines-2030-w6": {
   "kicker": "PARLAY PETE'S SPORTSBOOK",
@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 19, 2026 \u00b7 07:48 UTC",
-  "ts": 1797666497.5733497
+  "updated": "Dec 19, 2026 \u00b7 16:03 UTC",
+  "ts": 1797696208.8020277
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -453,5 +453,33 @@
   "lede": "Georgia 21, Oklahoma 14 \u00b7 Ford over Saahh",
   "updated": "Dec 19, 2026 \u00b7 07:48 UTC",
   "ts": 1797666495.8493817
+ },
+ "desk/top25-2030-w8": {
+  "kicker": "RSL REPORT",
+  "title": "RSL Top 25 \u00b7 2030 \u00b7 Week 7",
+  "lede": "League schools highlighted.",
+  "updated": "Dec 19, 2026 \u00b7 16:02 UTC",
+  "ts": 1797696142.18679
+ },
+ "pickem/lines-2030-w8": {
+  "kicker": "PARLAY PETE'S SPORTSBOOK",
+  "title": "Pete's Lines \u00b7 2030 \u00b7 Week 7",
+  "lede": "Every head-to-head on the board this week. Game of the Week is highlighted.",
+  "updated": "Dec 19, 2026 \u00b7 16:02 UTC",
+  "ts": 1797696174.8777058
+ },
+ "previews/2030-w8": {
+  "kicker": "H2H BREAKDOWN",
+  "title": "Week Breakdown \u00b7 2030 \u00b7 Week 7",
+  "lede": "Every head-to-head this week: ranks, coach series, streaks and Pete's line. Series records count games since the RSL Media Network started tracking (2030).",
+  "updated": "Dec 19, 2026 \u00b7 16:03 UTC",
+  "ts": 1797696194.306297
+ },
+ "report/2030-w7": {
+  "kicker": "THE RSL REPORT",
+  "title": "The RSL Report \u00b7 2030 \u00b7 Week 6 in Review",
+  "lede": "Last week's biggest headlines. Tap any story for the full page. The week ahead lives in H2H Previews.",
+  "updated": "Dec 19, 2026 \u00b7 16:03 UTC",
+  "ts": 1797696217.0285769
  }
 }
