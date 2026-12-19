@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 19, 2026 \u00b7 16:03 UTC",
-  "ts": 1797696208.8020277
+  "updated": "Dec 19, 2026 \u00b7 21:40 UTC",
+  "ts": 1797716416.131759
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -488,5 +488,12 @@
   "lede": "2030 \u00b7 Through Week 7 \u00b7 by Marcus Steele",
   "updated": "Dec 19, 2026 \u00b7 18:37 UTC",
   "ts": 1797705433.0694988
+ },
+ "recaps/2030/830865543": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 7",
+  "title": "UCF Torches Arizona State as Five Turnovers Bury the Sun Devils",
+  "lede": "UCF 48, Arizona State 24 \u00b7 Disco over Jefe",
+  "updated": "Dec 19, 2026 \u00b7 21:40 UTC",
+  "ts": 1797716414.1894853
  }
 }
