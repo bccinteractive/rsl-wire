@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 19, 2026 \u00b7 21:40 UTC",
-  "ts": 1797716416.131759
+  "updated": "Dec 20, 2026 \u00b7 06:13 UTC",
+  "ts": 1797747188.5880353
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -495,5 +495,19 @@
   "lede": "UCF 48, Arizona State 24 \u00b7 Disco over Jefe",
   "updated": "Dec 19, 2026 \u00b7 21:40 UTC",
   "ts": 1797716414.1894853
+ },
+ "recaps/2030/830865469": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 7",
+  "title": "Puff's Yellow Jackets Rob Oregon Blind in Atlanta, 31-20",
+  "lede": "Georgia Tech 31, Oregon 20 \u00b7 Puff over MastaDon",
+  "updated": "Dec 20, 2026 \u00b7 06:12 UTC",
+  "ts": 1797747177.6431746
+ },
+ "recaps/2030/830866093": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 7",
+  "title": "Mimic Pack Bombs Auburn: LSU Airs It Out for 62",
+  "lede": "LSU 62, Auburn 28 \u00b7 Mimic over russ",
+  "updated": "Dec 20, 2026 \u00b7 06:13 UTC",
+  "ts": 1797747187.3206482
  }
 }
