@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 20, 2026 \u00b7 06:13 UTC",
-  "ts": 1797747188.5880353
+  "updated": "Dec 20, 2026 \u00b7 21:29 UTC",
+  "ts": 1797802195.91308
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -509,5 +509,12 @@
   "lede": "LSU 62, Auburn 28 \u00b7 Mimic over russ",
   "updated": "Dec 20, 2026 \u00b7 06:13 UTC",
   "ts": 1797747187.3206482
+ },
+ "recaps/2030/830865930": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 7",
+  "title": "Ole Miss Edges TCU 31-28 in Week 7 Thriller",
+  "lede": "Ole Miss 31, TCU 28 \u00b7 lbguru over rondurg",
+  "updated": "Dec 20, 2026 \u00b7 21:29 UTC",
+  "ts": 1797802194.3864677
  }
 }
