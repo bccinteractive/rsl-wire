@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 21, 2026 \u00b7 07:12 UTC",
-  "ts": 1797837152.1691594
+  "updated": "Dec 21, 2026 \u00b7 23:48 UTC",
+  "ts": 1797896936.6445224
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -579,5 +579,12 @@
   "lede": "Last week's biggest headlines. Tap any story for the full page. The week ahead lives in H2H Previews.",
   "updated": "Dec 21, 2026 \u00b7 17:09 UTC",
   "ts": 1797872947.9250312
+ },
+ "recaps/2030/830865951": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 8",
+  "title": "Carmona Carves Up Sun Devils as No. 22 Miami Holds On, 31-24",
+  "lede": "Miami 31, Arizona State 24 \u00b7 YMF over Jefe",
+  "updated": "Dec 21, 2026 \u00b7 23:48 UTC",
+  "ts": 1797896934.8953078
  }
 }
