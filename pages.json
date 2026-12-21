@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 20, 2026 \u00b7 21:29 UTC",
-  "ts": 1797802195.91308
+  "updated": "Dec 21, 2026 \u00b7 07:12 UTC",
+  "ts": 1797837152.1691594
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -516,5 +516,26 @@
   "lede": "Ole Miss 31, TCU 28 \u00b7 lbguru over rondurg",
   "updated": "Dec 20, 2026 \u00b7 21:29 UTC",
   "ts": 1797802194.3864677
+ },
+ "recaps/2030/830865535": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 7",
+  "title": "Woo's Texas Survives Oklahoma Shootout, 24-21, Behind Three Interceptions",
+  "lede": "Texas 24, Oklahoma 21 \u00b7 Woo over Saahh",
+  "updated": "Dec 21, 2026 \u00b7 07:11 UTC",
+  "ts": 1797837112.9020994
+ },
+ "recaps/2030/830865634": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 7",
+  "title": "USC Flattens No. 6 BYU as Quan's Trojans Cruise, 35-7",
+  "lede": "USC 35, BYU 7 \u00b7 Quan over CoachK",
+  "updated": "Dec 21, 2026 \u00b7 07:12 UTC",
+  "ts": 1797837138.945803
+ },
+ "recaps/2030/830865872": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 7",
+  "title": "Miami Muzzles No. 18 Mississippi State, 27-7",
+  "lede": "Miami 27, Mississippi State 7 \u00b7 YMF over Potts",
+  "updated": "Dec 21, 2026 \u00b7 07:12 UTC",
+  "ts": 1797837147.881737
  }
 }
