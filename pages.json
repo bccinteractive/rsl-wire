@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 22, 2026 \u00b7 06:37 UTC",
-  "ts": 1797921474.100093
+  "updated": "Dec 22, 2026 \u00b7 20:49 UTC",
+  "ts": 1797972597.726884
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -600,5 +600,12 @@
   "lede": "Notre Dame 52, Washington 49 \u00b7 Dame over duece",
   "updated": "Dec 22, 2026 \u00b7 06:37 UTC",
   "ts": 1797921472.0999727
+ },
+ "recaps/2030/830866320": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 8",
+  "title": "Jules Survives Sills' 387-Yard Aerial Assault as No. 14 Indiana Edges No. 11 Penn State",
+  "lede": "Indiana 34, Penn State 31 \u00b7 jules over Cooke",
+  "updated": "Dec 22, 2026 \u00b7 20:49 UTC",
+  "ts": 1797972595.715143
  }
 }
