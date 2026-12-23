@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 22, 2026 \u00b7 20:49 UTC",
-  "ts": 1797972597.726884
+  "updated": "Dec 23, 2026 \u00b7 01:17 UTC",
+  "ts": 1797988678.936856
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -607,5 +607,12 @@
   "lede": "Indiana 34, Penn State 31 \u00b7 jules over Cooke",
   "updated": "Dec 22, 2026 \u00b7 20:49 UTC",
   "ts": 1797972595.715143
+ },
+ "recaps/2030/830865832": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 8",
+  "title": "Ford's Dawgs Survive Auburn's 444-Yard Air Raid, Win 48-30",
+  "lede": "Georgia 48, Auburn 30 \u00b7 Ford over russ",
+  "updated": "Dec 23, 2026 \u00b7 01:17 UTC",
+  "ts": 1797988676.7181764
  }
 }
