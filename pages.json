@@ -9,16 +9,16 @@
  "recruiting/commit-board": {
   "kicker": "RECRUITING WIRE",
   "title": "Commit Board \u00b7 2030",
-  "lede": "The national top 100: 66 committed, 65 of them to league schools, 34 still open.",
-  "updated": "Dec 21, 2026 \u00b7 17:09 UTC",
-  "ts": 1797872940.0963807
+  "lede": "The national top 100: 69 committed, 68 of them to league schools, 31 still open.",
+  "updated": "Dec 23, 2026 \u00b7 23:18 UTC",
+  "ts": 1798067914.5867784
  },
  "recruiting/five-stars": {
   "kicker": "RECRUITING WIRE",
-  "title": "5-Star Watch \u00b7 2030 \u00b7 Week 6",
-  "lede": "Every five-star in the 2030 class: 27 committed, 5 still open.",
-  "updated": "Dec 17, 2026 \u00b7 23:13 UTC",
-  "ts": 1797549181.3702743
+  "title": "5-Star Watch \u00b7 2030 \u00b7 Week 9",
+  "lede": "Every five-star in the 2030 class: 31 committed, 1 still open.",
+  "updated": "Dec 23, 2026 \u00b7 23:18 UTC",
+  "ts": 1798067909.3493466
  },
  "recruiting/battles": {
   "kicker": "RECRUITING WIRE",
@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 23, 2026 \u00b7 21:18 UTC",
-  "ts": 1798060681.7581344
+  "updated": "Dec 23, 2026 \u00b7 23:18 UTC",
+  "ts": 1798067919.2765796
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -621,5 +621,40 @@
   "lede": "TCU 17, Georgia Tech 10 \u00b7 rondurg over Puff",
   "updated": "Dec 23, 2026 \u00b7 21:17 UTC",
   "ts": 1798060679.852576
+ },
+ "recaps/2030/830865416": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 9",
+  "title": "LSU Mauls Alabama 38-13 as Mimic Takes Round One from CMJ",
+  "lede": "LSU 38, Alabama 13 \u00b7 Mimic over CMJ",
+  "updated": "Dec 23, 2026 \u00b7 23:17 UTC",
+  "ts": 1798067858.3823404
+ },
+ "desk/top25-2030-w10": {
+  "kicker": "RSL REPORT",
+  "title": "RSL Top 25 \u00b7 2030 \u00b7 Week 9",
+  "lede": "League schools highlighted.",
+  "updated": "Dec 23, 2026 \u00b7 23:17 UTC",
+  "ts": 1798067859.4655254
+ },
+ "pickem/lines-2030-w10": {
+  "kicker": "PARLAY PETE'S SPORTSBOOK",
+  "title": "Pete's Lines \u00b7 2030 \u00b7 Week 9",
+  "lede": "Every head-to-head on the board this week. Game of the Week is highlighted.",
+  "updated": "Dec 23, 2026 \u00b7 23:17 UTC",
+  "ts": 1798067879.4064767
+ },
+ "previews/2030-w10": {
+  "kicker": "H2H BREAKDOWN",
+  "title": "Week Breakdown \u00b7 2030 \u00b7 Week 9",
+  "lede": "Every head-to-head this week: ranks, coach series, streaks and Pete's line. Series records count games since the RSL Media Network started tracking (2030).",
+  "updated": "Dec 23, 2026 \u00b7 23:18 UTC",
+  "ts": 1798067905.8384225
+ },
+ "report/2030-w9": {
+  "kicker": "THE RSL REPORT",
+  "title": "The RSL Report \u00b7 2030 \u00b7 Week 8 in Review",
+  "lede": "Last week's biggest headlines. Tap any story for the full page. The week ahead lives in H2H Previews.",
+  "updated": "Dec 23, 2026 \u00b7 23:18 UTC",
+  "ts": 1798067927.0016315
  }
 }
