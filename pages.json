@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 23, 2026 \u00b7 01:17 UTC",
-  "ts": 1797988678.936856
+  "updated": "Dec 23, 2026 \u00b7 21:18 UTC",
+  "ts": 1798060681.7581344
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -614,5 +614,12 @@
   "lede": "Georgia 48, Auburn 30 \u00b7 Ford over russ",
   "updated": "Dec 23, 2026 \u00b7 01:17 UTC",
   "ts": 1797988676.7181764
+ },
+ "recaps/2030/830865525": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 8",
+  "title": "No. 20 TCU Stuns No. 10 Georgia Tech, 17-10, Behind Mekari's Arm",
+  "lede": "TCU 17, Georgia Tech 10 \u00b7 rondurg over Puff",
+  "updated": "Dec 23, 2026 \u00b7 21:17 UTC",
+  "ts": 1798060679.852576
  }
 }
