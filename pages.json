@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 23, 2026 \u00b7 23:18 UTC",
-  "ts": 1798067919.2765796
+  "updated": "Dec 24, 2026 \u00b7 01:51 UTC",
+  "ts": 1798077119.9200213
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -656,5 +656,12 @@
   "lede": "Last week's biggest headlines. Tap any story for the full page. The week ahead lives in H2H Previews.",
   "updated": "Dec 23, 2026 \u00b7 23:22 UTC",
   "ts": 1798068176.5282958
+ },
+ "recaps/2030/830866348": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 9",
+  "title": "No. 5 UCF Buries No. 12 BYU 35-7 as Disco's Knights Stay Perfect in the Turnover Column",
+  "lede": "UCF 35, BYU 7 \u00b7 Disco over CoachK",
+  "updated": "Dec 24, 2026 \u00b7 01:51 UTC",
+  "ts": 1798077118.4473095
  }
 }
