@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 24, 2026 \u00b7 01:51 UTC",
-  "ts": 1798077119.9200213
+  "updated": "Dec 24, 2026 \u00b7 21:29 UTC",
+  "ts": 1798147791.2316628
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -663,5 +663,19 @@
   "lede": "UCF 35, BYU 7 \u00b7 Disco over CoachK",
   "updated": "Dec 24, 2026 \u00b7 01:51 UTC",
   "ts": 1798077118.4473095
+ },
+ "recaps/2030/830865671": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 9",
+  "title": "Florida Stuns No. 11 Ole Miss in Defensive Grinder, 19-14",
+  "lede": "Florida 19, Ole Miss 14 \u00b7 Eliass over lbguru",
+  "updated": "Dec 24, 2026 \u00b7 21:29 UTC",
+  "ts": 1798147780.7087219
+ },
+ "recaps/2030/830866062": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 9",
+  "title": "Wilkes Airs It Out as No. 7 Tennessee Grounds No. 20 Miami",
+  "lede": "Tennessee 28, Miami 10 \u00b7 hibbs over YMF",
+  "updated": "Dec 24, 2026 \u00b7 21:29 UTC",
+  "ts": 1798147789.8012877
  }
 }
