@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 27, 2026 \u00b7 12:04 UTC",
-  "ts": 1798373074.9043655
+  "updated": "Dec 27, 2026 \u00b7 22:09 UTC",
+  "ts": 1798409340.9075904
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -712,5 +712,12 @@
   "lede": "Clemson 44, Florida State 7 \u00b7 Sergio over Chrissian",
   "updated": "Dec 27, 2026 \u00b7 12:04 UTC",
   "ts": 1798373072.5226946
+ },
+ "recaps/2030/830865498": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 10",
+  "title": "Miami Survives BYU's Air Raid, 28-25",
+  "lede": "Miami 28, BYU 25 \u00b7 YMF over CoachK",
+  "updated": "Dec 27, 2026 \u00b7 22:08 UTC",
+  "ts": 1798409338.821508
  }
 }
