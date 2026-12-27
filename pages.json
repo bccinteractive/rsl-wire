@@ -9,9 +9,9 @@
  "recruiting/commit-board": {
   "kicker": "RECRUITING WIRE",
   "title": "Commit Board \u00b7 2030",
-  "lede": "The national top 100: 69 committed, 68 of them to league schools, 31 still open.",
-  "updated": "Dec 23, 2026 \u00b7 23:18 UTC",
-  "ts": 1798067914.5867784
+  "lede": "The national top 100: 71 committed, 69 of them to league schools, 29 still open.",
+  "updated": "Dec 27, 2026 \u00b7 01:10 UTC",
+  "ts": 1798333855.046052
  },
  "recruiting/five-stars": {
   "kicker": "RECRUITING WIRE",
@@ -22,10 +22,10 @@
  },
  "recruiting/battles": {
   "kicker": "RECRUITING WIRE",
-  "title": "Recruiting Battles \u00b7 2030 \u00b7 Week 7",
-  "lede": "90 recruits with two or more league schools in the hunt. 'Battle' is the game's own final stage; Top 3 and Top 5 are close behind.",
-  "updated": "Dec 19, 2026 \u00b7 16:03 UTC",
-  "ts": 1797696197.9748807
+  "title": "Recruiting Battles \u00b7 2030 \u00b7 Week 10",
+  "lede": "65 recruits with two or more league schools in the hunt. 'Battle' is the game's own final stage; Top 3 and Top 5 are close behind.",
+  "updated": "Dec 27, 2026 \u00b7 01:10 UTC",
+  "ts": 1798333849.484521
  },
  "pickem/lines-2030-w6": {
   "kicker": "PARLAY PETE'S SPORTSBOOK",
@@ -677,5 +677,33 @@
   "lede": "Tennessee 28, Miami 10 \u00b7 hibbs over YMF",
   "updated": "Dec 24, 2026 \u00b7 21:29 UTC",
   "ts": 1798147789.8012877
+ },
+ "desk/top25-2030-w11": {
+  "kicker": "RSL REPORT",
+  "title": "RSL Top 25 \u00b7 2030 \u00b7 Week 10",
+  "lede": "League schools highlighted.",
+  "updated": "Dec 27, 2026 \u00b7 01:09 UTC",
+  "ts": 1798333780.5936425
+ },
+ "pickem/lines-2030-w11": {
+  "kicker": "PARLAY PETE'S SPORTSBOOK",
+  "title": "Pete's Lines \u00b7 2030 \u00b7 Week 10",
+  "lede": "Every head-to-head on the board this week. Game of the Week is highlighted.",
+  "updated": "Dec 27, 2026 \u00b7 01:10 UTC",
+  "ts": 1798333806.8188574
+ },
+ "previews/2030-w11": {
+  "kicker": "H2H BREAKDOWN",
+  "title": "Week Breakdown \u00b7 2030 \u00b7 Week 10",
+  "lede": "Every head-to-head this week: ranks, coach series, streaks and Pete's line. Series records count games since the RSL Media Network started tracking (2030).",
+  "updated": "Dec 27, 2026 \u00b7 01:10 UTC",
+  "ts": 1798333845.655192
+ },
+ "report/2030-w10": {
+  "kicker": "THE RSL REPORT",
+  "title": "The RSL Report \u00b7 2030 \u00b7 Week 9 in Review",
+  "lede": "Last week's biggest headlines. Tap any story for the full page. The week ahead lives in H2H Previews.",
+  "updated": "Dec 27, 2026 \u00b7 01:11 UTC",
+  "ts": 1798333861.931838
  }
 }
