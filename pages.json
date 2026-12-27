@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 24, 2026 \u00b7 21:29 UTC",
-  "ts": 1798147791.2316628
+  "updated": "Dec 27, 2026 \u00b7 12:04 UTC",
+  "ts": 1798373074.9043655
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -705,5 +705,12 @@
   "lede": "Last week's biggest headlines. Tap any story for the full page. The week ahead lives in H2H Previews.",
   "updated": "Dec 27, 2026 \u00b7 01:11 UTC",
   "ts": 1798333861.931838
+ },
+ "recaps/2030/830866314": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 10",
+  "title": "Clemson Buries No. 15 Florida State in a 37-Point Rout",
+  "lede": "Clemson 44, Florida State 7 \u00b7 Sergio over Chrissian",
+  "updated": "Dec 27, 2026 \u00b7 12:04 UTC",
+  "ts": 1798373072.5226946
  }
 }
