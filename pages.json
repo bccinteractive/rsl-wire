@@ -1,17 +1,17 @@
 {
  "recruiting/class-rankings": {
   "kicker": "RECRUITING WIRE",
-  "title": "Class Rankings \u00b7 2030 \u00b7 Week 8",
+  "title": "Class Rankings \u00b7 2030 \u00b7 Week 11",
   "lede": "National recruiting class rankings. League schools are highlighted; arrows show movement since last week's post.",
-  "updated": "Dec 21, 2026 \u00b7 17:08 UTC",
-  "ts": 1797872934.5981414
+  "updated": "Dec 28, 2026 \u00b7 21:46 UTC",
+  "ts": 1798494366.6575768
  },
  "recruiting/commit-board": {
   "kicker": "RECRUITING WIRE",
   "title": "Commit Board \u00b7 2030",
-  "lede": "The national top 100: 71 committed, 69 of them to league schools, 29 still open.",
-  "updated": "Dec 27, 2026 \u00b7 01:10 UTC",
-  "ts": 1798333855.046052
+  "lede": "The national top 100: 76 committed, 74 of them to league schools, 24 still open.",
+  "updated": "Dec 28, 2026 \u00b7 21:46 UTC",
+  "ts": 1798494372.195175
  },
  "recruiting/five-stars": {
   "kicker": "RECRUITING WIRE",
@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 28, 2026 \u00b7 10:20 UTC",
-  "ts": 1798453256.9082928
+  "updated": "Dec 28, 2026 \u00b7 21:46 UTC",
+  "ts": 1798494377.4940007
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -740,5 +740,40 @@
   "lede": "Ole Miss 38, Oregon 14 \u00b7 lbguru over MastaDon",
   "updated": "Dec 28, 2026 \u00b7 10:20 UTC",
   "ts": 1798453254.2845778
+ },
+ "recaps/2030/830865656": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 10",
+  "title": "Jules' Hoosiers Take Down Ohio State in Top-10 Showdown",
+  "lede": "Indiana 30, Ohio State 21 \u00b7 jules over Cudy",
+  "updated": "Dec 28, 2026 \u00b7 21:45 UTC",
+  "ts": 1798494310.0291927
+ },
+ "desk/top25-2030-w12": {
+  "kicker": "RSL REPORT",
+  "title": "RSL Top 25 \u00b7 2030 \u00b7 Week 11",
+  "lede": "League schools highlighted.",
+  "updated": "Dec 28, 2026 \u00b7 21:45 UTC",
+  "ts": 1798494311.8162465
+ },
+ "pickem/lines-2030-w12": {
+  "kicker": "PARLAY PETE'S SPORTSBOOK",
+  "title": "Pete's Lines \u00b7 2030 \u00b7 Week 11",
+  "lede": "Every head-to-head on the board this week. Game of the Week is highlighted.",
+  "updated": "Dec 28, 2026 \u00b7 21:45 UTC",
+  "ts": 1798494339.367624
+ },
+ "previews/2030-w12": {
+  "kicker": "H2H BREAKDOWN",
+  "title": "Week Breakdown \u00b7 2030 \u00b7 Week 11",
+  "lede": "Every head-to-head this week: ranks, coach series, streaks and Pete's line. Series records count games since the RSL Media Network started tracking (2030).",
+  "updated": "Dec 28, 2026 \u00b7 21:46 UTC",
+  "ts": 1798494363.425898
+ },
+ "report/2030-w11": {
+  "kicker": "THE RSL REPORT",
+  "title": "The RSL Report \u00b7 2030 \u00b7 Week 10 in Review",
+  "lede": "Last week's biggest headlines. Tap any story for the full page. The week ahead lives in H2H Previews.",
+  "updated": "Dec 28, 2026 \u00b7 21:46 UTC",
+  "ts": 1798494384.911527
  }
 }
