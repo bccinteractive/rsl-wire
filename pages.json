@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 27, 2026 \u00b7 22:09 UTC",
-  "ts": 1798409340.9075904
+  "updated": "Dec 28, 2026 \u00b7 02:23 UTC",
+  "ts": 1798424639.7727609
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -719,5 +719,19 @@
   "lede": "Miami 28, BYU 25 \u00b7 YMF over CoachK",
   "updated": "Dec 27, 2026 \u00b7 22:08 UTC",
   "ts": 1798409338.821508
+ },
+ "recaps/2030/830865444": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 10",
+  "title": "Hibbs Hangs 55 on Disco as UCF's QB Throws Six Picks",
+  "lede": "Tennessee 55, UCF 14 \u00b7 hibbs over Disco",
+  "updated": "Dec 28, 2026 \u00b7 02:23 UTC",
+  "ts": 1798424627.7888167
+ },
+ "recaps/2030/830865726": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 10",
+  "title": "Georgia Torches Florida 45-20 as Wilkes Throws Four Touchdowns on 15 Attempts",
+  "lede": "Georgia 45, Florida 20 \u00b7 Ford over Eliass",
+  "updated": "Dec 28, 2026 \u00b7 02:23 UTC",
+  "ts": 1798424638.096051
  }
 }
