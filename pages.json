@@ -206,8 +206,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 28, 2026 \u00b7 02:23 UTC",
-  "ts": 1798424639.7727609
+  "updated": "Dec 28, 2026 \u00b7 10:20 UTC",
+  "ts": 1798453256.9082928
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -733,5 +733,12 @@
   "lede": "Georgia 45, Florida 20 \u00b7 Ford over Eliass",
   "updated": "Dec 28, 2026 \u00b7 02:23 UTC",
   "ts": 1798424638.096051
+ },
+ "recaps/2030/830865530": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 10",
+  "title": "Knight Takes Oregon Apart: Ole Miss Rolls 38-14",
+  "lede": "Ole Miss 38, Oregon 14 \u00b7 lbguru over MastaDon",
+  "updated": "Dec 28, 2026 \u00b7 10:20 UTC",
+  "ts": 1798453254.2845778
  }
 }
