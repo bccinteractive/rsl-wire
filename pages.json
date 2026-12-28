@@ -985,5 +985,12 @@
   "lede": "Sorted by head-to-head record (2030 only). Tap a coach for the full page.",
   "updated": "Dec 28, 2026 \u00b7 22:54 UTC",
   "ts": 1798498454.0619154
+ },
+ "best/2030": {
+  "kicker": "BEST GAMES",
+  "title": "Best Games of 2030",
+  "lede": "Every head-to-head final, ranked by what happened in it.",
+  "updated": "Dec 28, 2026 \u00b7 22:56 UTC",
+  "ts": 1798498604.144258
  }
 }
