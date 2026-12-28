@@ -1,0 +1,28 @@
+/* Every table on the RSL Wire. Pages link to this file, so a fix here reaches old pages too. */
+.tw{overflow-x:auto;margin:8px 0 26px}
+.tw table{margin:0}
+th{vertical-align:bottom;white-space:nowrap}
+/* numbers and their headers share a right edge (a header's last letter has 2px of spacing after it) */
+th.n{text-align:right;padding-left:14px;padding-right:4px}
+td.n{text-align:right;padding-left:14px;font-variant-numeric:tabular-nums}
+th:first-child.n,td:first-child.n{padding-left:6px}
+/* breathing room between a number and the text after it, and matchup tables that line up down the page */
+td.n+td:not(.n):not(.l),th.n+th:not(.n):not(.l){padding-left:18px}
+th.n+th:last-child:not(.n){width:210px}
+main ul{padding-left:20px}
+/* stat tables stacked on one page: equal number columns, so the tables line up with each other */
+.stats th.n,.stats td.n{width:86px;min-width:62px}
+.stats th.n{white-space:normal}
+.stats th[data-sort]{cursor:pointer}
+.wide td:not(.n):not(.l){white-space:nowrap}
+@media(max-width:640px){
+th{letter-spacing:1px;font-size:11px} th.n{padding-right:5px}
+th.n,td.n{padding-left:8px} td.n{font-size:17px}
+.stats th.n,.stats td.n{width:58px;min-width:54px}
+/* the name stays put while the numbers scroll */
+.wide td.l+td,.wide th.l+th{position:sticky;left:0;background:#050505;z-index:1}
+td.n+td:not(.n):not(.l),th.n+th:not(.n):not(.l){padding-left:8px}
+/* a long team name wraps next to its logo, not under it */
+td:not(.l):not(.n):has(>img.logo:first-child){position:relative;padding-left:40px}
+td:not(.l):not(.n)>img.logo:first-child{position:absolute;left:6px;top:50%;margin:-14px 0 0}
+}
