@@ -13,7 +13,7 @@ let D, C, by, my = null;
 try { my = localStorage.getItem("rslwire.team"); } catch {}
 
 const NAV = [["scores", "Scores", [["scores", "This week", "Every game, scores and lines"], ["best", "Best games", "The season's games, ranked"]]],
-  ["coaches", "Coaches", [["coaches", "Standings", "Records against each other"], ["top25", "Top 25", "This week's poll"], ["teamstats", "Team stats", "Offense, defense, ball control"], ["trophies", "Trophy room", "Every title, by coach"]]],
+  ["coaches", "Coaches", [["coaches", "Standings", "Records against each other"], ["top25", "Top 25", "This week's poll"], ["power", "Power rankings", "Every coach, best to worst"], ["teamstats", "Team stats", "Offense, defense, ball control"], ["trophies", "Trophy room", "Every title, by coach"]]],
   ["stats", "Stats", [["stats", "Passing"], ["stats-rushing", "Rushing"], ["stats-receiving", "Receiving"], ["stats-defense", "Defense"], ["stats-blocking", "Blocking"], ["stats-kicking", "Kicking"], ["stats-punting", "Punting"], ["stats-returns", "Returns"]]],
   ["awards", "Awards", [["awards", "Heisman race", "Our candidates, by place"], ["awards-races", "Award races", "Maxwell, Biletnikoff and more"], ["awards-team", "All-RSL team", "Best season at each position"], ["awards-weekly", "Players of the week", "The latest weekly winners"]]],
   ["recruiting", "Recruiting", [["recruiting", "Class rankings", "Every coach's class"], ["recruiting-commits", "Commits", "Filter by stars, position, state"], ["recruiting-feed", "Latest", "Newest commits and flips"]]],
@@ -187,7 +187,7 @@ async function game(k) {
     () => box && ($("#bxt").onclick = e => { const v = e.target.dataset?.v; if (!v) return; $$("#bxt button").forEach(x => x.setAttribute("aria-pressed", x.dataset.v === v)); $("#bx").innerHTML = box(v); })];
 }
 
-const COACHTABS = [["coaches", "Standings"], ["teamstats", "Team stats"], ["top25", "Top 25"], ["trophies", "Trophy room"]];
+const COACHTABS = [["coaches", "Standings"], ["teamstats", "Team stats"], ["top25", "Top 25"], ["power", "Power rankings"], ["trophies", "Trophy room"]];
 const pct = s => { const [w, l] = s.split("-").map(Number); return w + l ? w / (w + l) + w / 1e3 : -1; };
 function coachesPage() {
   return ["Coaches", `<div class="wrap">${seg(COACHTABS, "coaches")}<div class="head"><div><h1>Coach standings</h1><p class="muted">Sorted by record against other coaches. Tap a column to sort by it.</p></div></div>${table("coaches", [
@@ -205,6 +205,18 @@ function teamStats() {
 }
 function top25() {
   return ["Top 25", `<div class="wrap">${seg(COACHTABS, "top25")}<div class="head"><div><h1>Top 25</h1><p class="muted">The poll going into ${esc(D.label)}. Arrows show how our teams moved since last week.</p></div></div>${table("top", [{h: "Rank", n: 1, w: 1, c: x => `<b>${x.r}</b>`}, {h: "Team", name: 1, c: x => link(cHref(x.t), `${logo(x.t)}<span><b>${esc(x.t)}</b><small>${esc(coachOf(x.t) || "CPU")}</small></span>`, "who")}, {h: "Record", n: 1, c: x => x.rec}, {h: "Move", n: 1, c: x => { if (!(x.t in by)) return ""; const p = D.move[x.t]; if (!p || p > 25) return "New"; const d = p - x.r; return d ? `<span class="${d > 0 ? "win" : "loss"}">${d > 0 ? "▲" : "▼"} ${Math.abs(d)}</span>` : "–"; }}], D.top25, {my: x => isMy(x.t)})}</div>`];
+}
+
+function power(a) {
+  const L = D.power || [], i = a ? L.findIndex(x => x.id === a) : 0, x = L[i];
+  if (a && !x) return page(`desk/power-${a}`);
+  const head = `${seg(COACHTABS, "power")}<div class="head"><div><h1>Coach power rankings</h1><p class="muted">Every coach, ranked on win rate, poll rank and roster strength. New rankings come out every four weeks.</p></div>`;
+  if (!x) return ["Power rankings", `<div class="wrap">${head}</div><p class="muted">The first rankings of the season aren't out yet.</p></div>`];
+  const was = L[i + 1], old = was && Object.fromEntries(was.rows.map(r => [r[1], r[4]]));
+  const name = r => { const n = coachOf(r[1]); return n && n.toLowerCase() === r[0].toLowerCase() ? n : r[0]; };
+  const cols = [{h: "Rank", n: 1, w: 1, c: r => `<b>${r[4]}</b>`}, {h: "Coach", name: 1, c: r => link(cHref(r[1]), `${logo(r[1])}<span><b>${esc(name(r))}</b><small>${esc(r[1])}</small></span>`, "who")}, {h: "Record", t: "Record when the rankings came out", n: 1, c: r => r[2]}, {h: "Poll", t: "Poll rank when the rankings came out", n: 1, c: r => r[3] ? "#" + r[3] : "–"}];
+  if (old) cols.push({h: "Move", t: `Since ${was.w}`, n: 1, c: r => { const d = old[r[1]] ? old[r[1]] - r[4] : null; return d == null ? "New" : d ? `<span class="${d > 0 ? "win" : "loss"}">${d > 0 ? "▲" : "▼"} ${Math.abs(d)}</span>` : "–"; }});
+  return ["Power rankings", `<div class="wrap">${head}${L.length > 1 ? `<div class="filters" style="margin:0"><label class="sr" for="pw">Week</label><select id="pw">${L.map(y => `<option value="${y.id}"${y === x ? " selected" : ""}>${esc(y.w)}${y === L[0] ? " (latest)" : ""}</option>`).join("")}</select></div>` : ""}</div><p class="muted" style="margin-bottom:12px">As of ${esc(x.w)}.${was ? ` Arrows show moves since ${esc(was.w)}.` : ""}</p><div class="pw">${table("pw", cols, x.rows, {my: r => isMy(r[1])})}</div></div>`, () => { const s = $("#pw"); if (s) s.onchange = e => location.hash = `power-${e.target.value}`; }];
 }
 
 /* trophies: photos of the real ones (tools/cut_trophy_photos.py) */
@@ -345,10 +357,10 @@ const jump = id => id && setTimeout(() => $(`#at-${id}`)?.scrollIntoView(), 0);
 const missing = m => ["Not found", `<div class="wrap pad"><h1>${m}</h1><p style="margin-top:16px"><a class="link" href="#home">Go to this week</a></p></div>`];
 
 /* ---------- router and chrome ---------- */
-const ROUTES = {home, scores, best: bestGames, game, coaches: coachesPage, teamstats: teamStats, top25, trophies, coach, stats, player: playerPage, awards, recruiting, news, story, page, history};
+const ROUTES = {home, scores, best: bestGames, game, coaches: coachesPage, teamstats: teamStats, top25, power, trophies, coach, stats, player: playerPage, awards, recruiting, news, story, page, history};
 /* names the old front page used */
 const OLD = {report: "news-report", week: "home", rankings: "top25", records: "history-records"};
-const PARENT = {best: "scores", game: "scores", teamstats: "coaches", top25: "coaches", trophies: "coaches", coach: "coaches", player: "stats", story: "news", page: "news"};
+const PARENT = {best: "scores", game: "scores", teamstats: "coaches", top25: "coaches", power: "coaches", trophies: "coaches", coach: "coaches", player: "stats", story: "news", page: "news"};
 let turn = 0, prevBase = "";
 async function go() {
   let h = "home"; try { h = decodeURIComponent(location.hash.slice(1)) || h; } catch {} h = OLD[h] || h; if (h === "main") return;

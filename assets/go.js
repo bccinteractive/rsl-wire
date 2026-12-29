@@ -7,6 +7,7 @@ window.rslRoute = path => {   // "recaps/2030/123" -> "game-123"
   if (dir === "recaps") return `game-${f.split("/").pop()}`;
   if (dir === "coaches") return f === "index" ? "coaches" : f === "stats" ? "teamstats" : `coach-${f}`;
   if (dir === "best") return "best";
+  if (dir === "desk" && f.startsWith("power-")) return f;
   if (dir === "records") return "history-records";
   if (dir === "recruiting") return f === "class-rankings" ? "recruiting" : "recruiting-commits";
   if (dir === "history" && f === "index") return "history";
