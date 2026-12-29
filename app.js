@@ -210,13 +210,13 @@ function top25() {
 function power(a) {
   const L = D.power || [], i = a ? L.findIndex(x => x.id === a) : 0, x = L[i];
   if (a && !x) return page(`desk/power-${a}`);
-  const head = `${seg(COACHTABS, "power")}<div class="head"><div><h1>Coach power rankings</h1><p class="muted">Every coach, ranked on win rate, poll rank and roster strength. New rankings come out every four weeks.</p></div>`;
+  const head = `${seg(COACHTABS, "power")}<div class="head"><div><h1>Coach power rankings</h1><p class="muted">Every coach, ranked on win rate, poll rank and roster strength. New rankings come out every week.</p></div>`;
   if (!x) return ["Power rankings", `<div class="wrap">${head}</div><p class="muted">The first rankings of the season aren't out yet.</p></div>`];
   const was = L[i + 1], old = was && Object.fromEntries(was.rows.map(r => [r[1], r[4]]));
   const name = r => { const n = coachOf(r[1]); return n && n.toLowerCase() === r[0].toLowerCase() ? n : r[0]; };
   const cols = [{h: "Rank", n: 1, w: 1, c: r => `<b>${r[4]}</b>`}, {h: "Coach", name: 1, c: r => link(cHref(r[1]), `${logo(r[1])}<span><b>${esc(name(r))}</b><small>${esc(r[1])}</small></span>`, "who")}, {h: "Record", t: "Record when the rankings came out", n: 1, c: r => r[2]}, {h: "Poll", t: "Poll rank when the rankings came out", n: 1, c: r => r[3] ? "#" + r[3] : "–"}];
   if (old) cols.push({h: "Move", t: `Since ${was.w}`, n: 1, c: r => { const d = old[r[1]] ? old[r[1]] - r[4] : null; return d == null ? "New" : d ? `<span class="${d > 0 ? "win" : "loss"}">${d > 0 ? "▲" : "▼"} ${Math.abs(d)}</span>` : "–"; }});
-  return ["Power rankings", `<div class="wrap">${head}${L.length > 1 ? `<div class="filters" style="margin:0"><label class="sr" for="pw">Week</label><select id="pw">${L.map(y => `<option value="${y.id}"${y === x ? " selected" : ""}>${esc(y.w)}${y === L[0] ? " (latest)" : ""}</option>`).join("")}</select></div>` : ""}</div><p class="muted" style="margin-bottom:12px">As of ${esc(x.w)}.${was ? ` Arrows show moves since ${esc(was.w)}.` : ""}</p><div class="pw">${table("pw", cols, x.rows, {my: r => isMy(r[1])})}</div></div>`, () => { const s = $("#pw"); if (s) s.onchange = e => location.hash = `power-${e.target.value}`; }];
+  return ["Power rankings", `<div class="wrap">${head}${L.length > 1 ? `<div class="filters" style="margin:0"><label class="sr" for="pw">Week</label><select id="pw">${L.map(y => `<option value="${y.id}"${y === x ? " selected" : ""}>${esc(y.w)}${y === L[0] ? " (latest)" : ""}</option>`).join("")}</select></div>` : ""}</div><p class="muted" style="margin-bottom:12px">As of ${esc(x.w)}.${was ? ` Arrows show moves since ${esc(was.w)}.` : ""}${x.est ? " This week is an estimate: there's no poll on file from before Week 5, so it uses scoring margin in its place." : ""}</p><div class="pw">${table("pw", cols, x.rows, {my: r => isMy(r[1])})}</div></div>`, () => { const s = $("#pw"); if (s) s.onchange = e => location.hash = `power-${e.target.value}`; }];
 }
 
 /* trophies: photos of the real ones (tools/cut_trophy_photos.py) */
