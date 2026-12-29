@@ -992,5 +992,54 @@
   "lede": "Per game, for games each coach played, so sims and CPU-run games are left out. Tap a column to sort it, and tap again to flip it.",
   "updated": "Dec 29, 2026 \u00b7 02:42 UTC",
   "ts": 1798512141.40224
+ },
+ "desk/power-2030-w4": {
+  "kicker": "RSL REPORT",
+  "title": "Coach Power Rankings \u00b7 2030 \u00b7 Week 3",
+  "lede": "Estimate: every league coach, ranked on win rate, scoring margin and roster strength. No poll is on file for this week.",
+  "updated": "Dec 29, 2026 \u00b7 03:01 UTC",
+  "ts": 1798513316.0621417
+ },
+ "desk/power-2030-w5": {
+  "kicker": "RSL REPORT",
+  "title": "Coach Power Rankings \u00b7 2030 \u00b7 Week 4",
+  "lede": "Estimate: every league coach, ranked on win rate, scoring margin and roster strength. No poll is on file for this week.",
+  "updated": "Dec 29, 2026 \u00b7 03:01 UTC",
+  "ts": 1798513316.064467
+ },
+ "desk/power-2030-w7": {
+  "kicker": "RSL REPORT",
+  "title": "Coach Power Rankings \u00b7 2030 \u00b7 Week 6",
+  "lede": "Every league coach, ranked on win rate, poll rank and roster strength.",
+  "updated": "Dec 29, 2026 \u00b7 03:01 UTC",
+  "ts": 1798513316.0667746
+ },
+ "desk/power-2030-w8": {
+  "kicker": "RSL REPORT",
+  "title": "Coach Power Rankings \u00b7 2030 \u00b7 Week 7",
+  "lede": "Every league coach, ranked on win rate, poll rank and roster strength.",
+  "updated": "Dec 29, 2026 \u00b7 03:01 UTC",
+  "ts": 1798513316.0698042
+ },
+ "desk/power-2030-w10": {
+  "kicker": "RSL REPORT",
+  "title": "Coach Power Rankings \u00b7 2030 \u00b7 Week 9",
+  "lede": "Every league coach, ranked on win rate, poll rank and roster strength.",
+  "updated": "Dec 29, 2026 \u00b7 03:01 UTC",
+  "ts": 1798513316.0723166
+ },
+ "desk/power-2030-w11": {
+  "kicker": "RSL REPORT",
+  "title": "Coach Power Rankings \u00b7 2030 \u00b7 Week 10",
+  "lede": "Every league coach, ranked on win rate, poll rank and roster strength.",
+  "updated": "Dec 29, 2026 \u00b7 03:01 UTC",
+  "ts": 1798513316.0749433
+ },
+ "desk/power-2030-w12": {
+  "kicker": "RSL REPORT",
+  "title": "Coach Power Rankings \u00b7 2030 \u00b7 Week 11",
+  "lede": "Every league coach, ranked on win rate, poll rank and roster strength.",
+  "updated": "Dec 29, 2026 \u00b7 03:01 UTC",
+  "ts": 1798513316.0771716
  }
 }
