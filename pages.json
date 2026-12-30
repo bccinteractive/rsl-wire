@@ -15,10 +15,10 @@
  },
  "recruiting/five-stars": {
   "kicker": "RECRUITING WIRE",
-  "title": "5-Star Watch \u00b7 2030 \u00b7 Week 9",
+  "title": "5-Star Watch \u00b7 2030 \u00b7 Week 12",
   "lede": "Every five-star in the 2030 class: 31 committed, 1 still open.",
-  "updated": "Dec 23, 2026 \u00b7 23:18 UTC",
-  "ts": 1798067909.3493466
+  "updated": "Dec 30, 2026 \u00b7 19:19 UTC",
+  "ts": 1798658378.7824774
  },
  "pickem/lines-2030-w6": {
   "kicker": "PARLAY PETE'S SPORTSBOOK",
@@ -199,8 +199,8 @@
   "kicker": "RECORD BOOK",
   "title": "The RSL Record Book",
   "lede": "Every H2H game since the bot started, plus the dynasty's national champions.",
-  "updated": "Dec 30, 2026 \u00b7 08:40 UTC",
-  "ts": 1798620003.6014216
+  "updated": "Dec 30, 2026 \u00b7 19:19 UTC",
+  "ts": 1798658384.8573282
  },
  "history/cfb25-season-12": {
   "kicker": "LEAGUE HISTORY \u00b7 CFB25",
@@ -780,218 +780,218 @@
   "kicker": "COACH PAGE",
   "title": "Dame \u00b7 Notre Dame",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.3999562
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5131304
  },
  "coaches/j-ford10": {
   "kicker": "COACH PAGE",
   "title": "Ford \u00b7 Georgia",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.41646
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5230427
  },
  "coaches/symd11274": {
   "kicker": "COACH PAGE",
   "title": "Symd \u00b7 Michigan",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4018064
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5156603
  },
  "coaches/the-woo43": {
   "kicker": "COACH PAGE",
   "title": "Woo \u00b7 Texas",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4047809
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.518186
  },
  "coaches/du2ecetrey": {
   "kicker": "COACH PAGE",
   "title": "duece \u00b7 Washington",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.414546
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5396085
  },
  "coaches/thehibbler": {
   "kicker": "COACH PAGE",
   "title": "hibbs \u00b7 Tennessee",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4125469
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5206046
  },
  "coaches/brojules21": {
   "kicker": "COACH PAGE",
   "title": "jules \u00b7 Indiana",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4183016
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5254438
  },
  "coaches/lbguru5": {
   "kicker": "COACH PAGE",
   "title": "lbguru \u00b7 Ole Miss",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4201996
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5279026
  },
  "coaches/qbanknight34": {
   "kicker": "COACH PAGE",
   "title": "Disco \u00b7 UCF",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4220488
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5302215
  },
  "coaches/superstubs810": {
   "kicker": "COACH PAGE",
   "title": "Quan \u00b7 USC",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4239492
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5325713
  },
  "coaches/bigcudycud": {
   "kicker": "COACH PAGE",
   "title": "Cudy \u00b7 Ohio State",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4257112
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5348723
  },
  "coaches/mimic-vip": {
   "kicker": "COACH PAGE",
   "title": "Mimic \u00b7 LSU",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4275165
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5371804
  },
  "coaches/iimyhmmout": {
   "kicker": "COACH PAGE",
   "title": "TeeWhy \u00b7 Nebraska",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4293516
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5421906
  },
  "coaches/young-ymf": {
   "kicker": "COACH PAGE",
   "title": "YMF \u00b7 Miami",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.431281
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5446968
  },
  "coaches/ekofying": {
   "kicker": "COACH PAGE",
   "title": "Cooke \u00b7 Penn State",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4330938
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5471566
  },
  "coaches/rondurg9": {
   "kicker": "COACH PAGE",
   "title": "rondurg \u00b7 TCU",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4349496
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5494905
  },
  "coaches/puff0nh3rb": {
   "kicker": "COACH PAGE",
   "title": "Puff \u00b7 Georgia Tech",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4367678
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.551769
  },
  "coaches/setthastandard": {
   "kicker": "COACH PAGE",
   "title": "Chrissian \u00b7 Florida State",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4386978
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5539937
  },
  "coaches/skullmaster51": {
   "kicker": "COACH PAGE",
   "title": "Eliass \u00b7 Florida",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4423544
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5677118
  },
  "coaches/jefepollo14": {
   "kicker": "COACH PAGE",
   "title": "Jefe \u00b7 Arizona State",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4442377
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5748336
  },
  "coaches/roc-camp": {
   "kicker": "COACH PAGE",
   "title": "Camp \u00b7 Wisconsin",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4459898
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5771315
  },
  "coaches/cmjohnson04": {
   "kicker": "COACH PAGE",
   "title": "CMJ \u00b7 Alabama",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.440561
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5562606
  },
  "coaches/coachk1376": {
   "kicker": "COACH PAGE",
   "title": "CoachK \u00b7 BYU",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.447906
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.579546
  },
  "coaches/mastadon-36": {
   "kicker": "COACH PAGE",
   "title": "MastaDon \u00b7 Oregon",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4496734
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5701394
  },
  "coaches/dakingpotts27": {
   "kicker": "COACH PAGE",
   "title": "Potts \u00b7 Mississippi State",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4515972
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5724711
  },
  "coaches/russties1": {
   "kicker": "COACH PAGE",
   "title": "russ \u00b7 Auburn",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4535775
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5819292
  },
  "coaches/saahh-g": {
   "kicker": "COACH PAGE",
   "title": "Saahh \u00b7 Oklahoma",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.455666
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5842574
  },
  "coaches/tribalfever8213": {
   "kicker": "COACH PAGE",
   "title": "Sergio \u00b7 Clemson",
   "lede": "",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4573925
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5865726
  },
  "coaches/index": {
   "kicker": "COACHES",
   "title": "Every RSL Coach",
   "lede": "Sorted by head-to-head record (2030 only). Tap a coach for the full page.",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4626064
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5930083
  },
  "best/2030": {
   "kicker": "BEST GAMES",
   "title": "Best Games of 2030",
   "lede": "Every head-to-head final, ranked by what happened in it.",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4663768
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5973368
  },
  "coaches/stats": {
   "kicker": "COACHES",
   "title": "2030 Team Stats",
   "lede": "Per game, for games each coach played, so sims and CPU-run games are left out. Tap a column to sort it, and tap again to flip it.",
-  "updated": "Dec 30, 2026 \u00b7 16:57 UTC",
-  "ts": 1798649848.4606571
+  "updated": "Dec 30, 2026 \u00b7 19:20 UTC",
+  "ts": 1798658420.5906103
  },
  "desk/power-2030-w4": {
   "kicker": "RSL REPORT",
@@ -1055,5 +1055,68 @@
   "lede": "Tennessee 45, Arizona State 7 \u00b7 hibbs over Jefe",
   "updated": "Dec 30, 2026 \u00b7 08:40 UTC",
   "ts": 1798620001.292164
+ },
+ "recaps/2030/830865630": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 11",
+  "title": "Oregon Overpowers Wisconsin 45-27 to Even Up at 6-3",
+  "lede": "Oregon 45, Wisconsin 27 \u00b7 MastaDon over Camp",
+  "updated": "Dec 30, 2026 \u00b7 19:17 UTC",
+  "ts": 1798658265.0884807
+ },
+ "recaps/2030/830865635": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 11",
+  "title": "Potts Picks Off Three Spann Passes, Mississippi State Outlasts BYU 44-30",
+  "lede": "Mississippi State 44, BYU 30 \u00b7 Potts over CoachK",
+  "updated": "Dec 30, 2026 \u00b7 19:17 UTC",
+  "ts": 1798658275.3946438
+ },
+ "recaps/2030/830866180": {
+  "kicker": "H2H RECAP \u00b7 2030 \u00b7 Week 11",
+  "title": "No. 4 Texas Survives No. 8 Washington in a Two-Point Thriller",
+  "lede": "Texas 42, Washington 40 \u00b7 Woo over duece",
+  "updated": "Dec 30, 2026 \u00b7 19:18 UTC",
+  "ts": 1798658310.3820734
+ },
+ "desk/top25-2030-w13": {
+  "kicker": "RSL REPORT",
+  "title": "RSL Top 25 \u00b7 2030 \u00b7 Week 12",
+  "lede": "League schools highlighted.",
+  "updated": "Dec 30, 2026 \u00b7 19:18 UTC",
+  "ts": 1798658312.193626
+ },
+ "desk/power-2030-w13": {
+  "kicker": "RSL REPORT",
+  "title": "Coach Power Rankings \u00b7 2030 \u00b7 Week 12",
+  "lede": "Every league coach, ranked on win rate, poll rank and roster strength.",
+  "updated": "Dec 30, 2026 \u00b7 19:18 UTC",
+  "ts": 1798658317.5705717
+ },
+ "desk/heisman-2030-w13": {
+  "kicker": "RSL REPORT",
+  "title": "Heisman Watch \u00b7 2030 \u00b7 Week 12",
+  "lede": "",
+  "updated": "Dec 30, 2026 \u00b7 19:18 UTC",
+  "ts": 1798658322.333577
+ },
+ "pickem/lines-2030-w13": {
+  "kicker": "PARLAY PETE'S SPORTSBOOK",
+  "title": "Pete's Lines \u00b7 2030 \u00b7 Week 12",
+  "lede": "Every head-to-head on the board this week. Game of the Week is highlighted.",
+  "updated": "Dec 30, 2026 \u00b7 19:19 UTC",
+  "ts": 1798658343.6697598
+ },
+ "previews/2030-w13": {
+  "kicker": "H2H BREAKDOWN",
+  "title": "Week Breakdown \u00b7 2030 \u00b7 Week 12",
+  "lede": "Every head-to-head this week: ranks, coach series, streaks and Pete's line. Series records count games since the RSL Media Network started tracking (2030).",
+  "updated": "Dec 30, 2026 \u00b7 19:19 UTC",
+  "ts": 1798658374.6319747
+ },
+ "report/2030-w12": {
+  "kicker": "THE RSL REPORT",
+  "title": "The RSL Report \u00b7 2030 \u00b7 Week 11 in Review",
+  "lede": "Last week's biggest headlines. Tap any story for the full page. The week ahead lives in H2H Previews.",
+  "updated": "Dec 30, 2026 \u00b7 19:19 UTC",
+  "ts": 1798658395.4931073
  }
 }
