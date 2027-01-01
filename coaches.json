@@ -23,7 +23,7 @@
     "2029 Big Ten Champion",
     "2028 Big Ten Champion"
    ],
-   "joke": "Symd is 10-0 but scored 26 on Penn State. The #1 offense in the country apparently took that Saturday off.",
+   "joke": "Symd is 10-0 and has scored 47.6 a game, yet he's only 3-0 against real coaches. The other 7 were apparently warm-ups.",
    "best": {
     "text": "Beat Penn State, 26-21",
     "week": "Week 12",
@@ -89,51 +89,6 @@
    }
   },
   {
-   "coach": "Dame",
-   "team": "Notre Dame",
-   "url": "https://bccinteractive.github.io/rsl-wire/coaches/xdjthehitman-32x.html",
-   "rank": 7,
-   "record": "9-1",
-   "h2h": "5-1",
-   "h2h_place": 3,
-   "of": 29,
-   "streak": "L1",
-   "ppg": 41.5,
-   "ppg_place": 9,
-   "papg": 23.8,
-   "papg_place": 22,
-   "ranked_wins": 3,
-   "class_rank": 21,
-   "trophies": [
-    "2029 National Champion",
-    "2028 National Champion",
-    "2027 Big Ten Champion",
-    "2026 ACC Champion"
-   ],
-   "joke": "Dame's Notre Dame is 27th of 29 in turnovers and still 9-1. Giving it away has never looked so comfortable.",
-   "best": {
-    "text": "Beat Washington, 52-49",
-    "week": "Week 8",
-    "why": [
-     "3-point game",
-     "top-10 matchup",
-     "came back from 14 down"
-    ],
-    "score": 47,
-    "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830866058.html"
-   },
-   "next": {
-    "text": "vs Pittsburgh (CPU)",
-    "h2h": false,
-    "now": true,
-    "week": "Week 13",
-    "opp_record": "3-7",
-    "series": null,
-    "last": null,
-    "line": null
-   }
-  },
-  {
    "coach": "hibbs",
    "team": "Tennessee",
    "url": "https://bccinteractive.github.io/rsl-wire/coaches/thehibbler.html",
@@ -174,44 +129,48 @@
    }
   },
   {
-   "coach": "lbguru",
-   "team": "Ole Miss",
-   "url": "https://bccinteractive.github.io/rsl-wire/coaches/lbguru5.html",
-   "rank": 12,
+   "coach": "Dame",
+   "team": "Notre Dame",
+   "url": "https://bccinteractive.github.io/rsl-wire/coaches/xdjthehitman-32x.html",
+   "rank": 7,
    "record": "9-1",
    "h2h": "4-1",
-   "h2h_place": 5,
+   "h2h_place": 4,
    "of": 29,
-   "streak": "W3",
-   "ppg": 40.7,
-   "ppg_place": 12,
-   "papg": 13.9,
-   "papg_place": 1,
-   "ranked_wins": 1,
-   "class_rank": 5,
-   "trophies": [],
-   "joke": "",
+   "streak": "L1",
+   "ppg": 41.5,
+   "ppg_place": 9,
+   "papg": 23.8,
+   "papg_place": 22,
+   "ranked_wins": 3,
+   "class_rank": 25,
+   "trophies": [
+    "2029 National Champion",
+    "2028 National Champion",
+    "2027 Big Ten Champion",
+    "2026 ACC Champion"
+   ],
+   "joke": "Dame is 2nd in passing yards at 397 a game and 27th in turnovers. Generous with the ball in every possible way.",
    "best": {
-    "text": "Beat TCU, 31-28",
-    "week": "Week 7",
+    "text": "Beat Washington, 52-49",
+    "week": "Week 8",
     "why": [
      "3-point game",
-     "ranked matchup",
-     "overtime",
-     "#19 beat #16"
+     "top-10 matchup",
+     "came back from 14 down"
     ],
-    "score": 47.8,
-    "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830865930.html"
+    "score": 47,
+    "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830866058.html"
    },
    "next": {
-    "text": "vs #9 Georgia Tech (Puff)",
-    "h2h": true,
+    "text": "vs Pittsburgh (CPU)",
+    "h2h": false,
     "now": true,
     "week": "Week 13",
-    "opp_record": "9-1",
+    "opp_record": "3-7",
     "series": null,
     "last": null,
-    "line": "Ole Miss -11.5"
+    "line": null
    }
   },
   {
@@ -221,7 +180,7 @@
    "rank": 6,
    "record": "8-2",
    "h2h": "3-1",
-   "h2h_place": 6,
+   "h2h_place": 5,
    "of": 29,
    "streak": "W3",
    "ppg": 41.4,
@@ -229,7 +188,7 @@
    "papg": 19.1,
    "papg_place": 9,
    "ranked_wins": 3,
-   "class_rank": 15,
+   "class_rank": 20,
    "trophies": [],
    "joke": "",
    "best": {
@@ -255,13 +214,54 @@
    }
   },
   {
+   "coach": "lbguru",
+   "team": "Ole Miss",
+   "url": "https://bccinteractive.github.io/rsl-wire/coaches/lbguru5.html",
+   "rank": 12,
+   "record": "9-1",
+   "h2h": "3-1",
+   "h2h_place": 5,
+   "of": 29,
+   "streak": "W3",
+   "ppg": 40.7,
+   "ppg_place": 12,
+   "papg": 13.9,
+   "papg_place": 1,
+   "ranked_wins": 2,
+   "class_rank": 5,
+   "trophies": [],
+   "joke": "lbguru's defense allows 13.9 a game, 1st of the 29 coaches, and still lost to Florida 19-14. Bend, don't break, except then.",
+   "best": {
+    "text": "Beat TCU, 31-28",
+    "week": "Week 7",
+    "why": [
+     "3-point game",
+     "ranked matchup",
+     "overtime",
+     "#19 beat #16"
+    ],
+    "score": 47.8,
+    "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830865930.html"
+   },
+   "next": {
+    "text": "vs #9 Georgia Tech (Puff)",
+    "h2h": true,
+    "now": true,
+    "week": "Week 13",
+    "opp_record": "9-1",
+    "series": null,
+    "last": null,
+    "line": "Ole Miss -11.5"
+   }
+  },
+  {
    "coach": "Mimic",
    "team": "LSU",
    "url": "https://bccinteractive.github.io/rsl-wire/coaches/mimic-vip.html",
    "rank": 4,
    "record": "9-1",
    "h2h": "3-1",
-   "h2h_place": 6,
+   "h2h_place": 5,
    "of": 29,
    "streak": "W9",
    "ppg": 44.4,
@@ -269,7 +269,7 @@
    "papg": 20.3,
    "papg_place": 10,
    "ranked_wins": 2,
-   "class_rank": 11,
+   "class_rank": 13,
    "trophies": [
     "2028 SEC Champion",
     "2026 National Champion",
@@ -312,7 +312,7 @@
    "papg": 20.7,
    "papg_place": 12,
    "ranked_wins": 2,
-   "class_rank": 28,
+   "class_rank": 9,
    "trophies": [],
    "joke": "",
    "best": {
@@ -351,7 +351,7 @@
    "papg": 21.2,
    "papg_place": 15,
    "ranked_wins": 3,
-   "class_rank": 43,
+   "class_rank": 28,
    "trophies": [],
    "joke": "",
    "best": {
@@ -395,7 +395,7 @@
     "2027 National Champion",
     "2026 Big Ten Champion"
    ],
-   "joke": "Cudy's Ohio State allows 173 passing yards a game, best of the 29, and still lost to Indiana 30-21. Somebody found a way.",
+   "joke": "",
    "best": {
     "text": "Beat Oklahoma, 52-35",
     "week": "Week 5",
@@ -414,44 +414,6 @@
     "series": null,
     "last": null,
     "line": "Ohio State -5.5"
-   }
-  },
-  {
-   "coach": "Puff",
-   "team": "Georgia Tech",
-   "url": "https://bccinteractive.github.io/rsl-wire/coaches/puff0nh3rb.html",
-   "rank": 9,
-   "record": "9-1",
-   "h2h": "2-1",
-   "h2h_place": 10,
-   "of": 29,
-   "streak": "W4",
-   "ppg": 33.0,
-   "ppg_place": 18,
-   "papg": 18.9,
-   "papg_place": 8,
-   "ranked_wins": 0,
-   "class_rank": 31,
-   "trophies": [],
-   "joke": "",
-   "best": {
-    "text": "Beat UCLA, 27-13",
-    "week": "Week 11",
-    "why": [
-     "came back from 7 down"
-    ],
-    "score": 14,
-    "url": null
-   },
-   "next": {
-    "text": "at #12 Ole Miss (lbguru)",
-    "h2h": true,
-    "now": true,
-    "week": "Week 13",
-    "opp_record": "9-1",
-    "series": null,
-    "last": null,
-    "line": "Ole Miss -11.5"
    }
   },
   {
@@ -507,9 +469,9 @@
    "papg": 20.8,
    "papg_place": 13,
    "ranked_wins": 1,
-   "class_rank": 9,
+   "class_rank": 10,
    "trophies": [],
-   "joke": "",
+   "joke": "Ford's defense is 29th of 29 in passing yards allowed at 278 a game. Georgia's secondary is basically a welcome wagon.",
    "best": {
     "text": "Beat Oklahoma, 21-14",
     "week": "Week 6",
@@ -532,49 +494,6 @@
    }
   },
   {
-   "coach": "rondurg",
-   "team": "TCU",
-   "url": "https://bccinteractive.github.io/rsl-wire/coaches/rondurg9.html",
-   "rank": 10,
-   "record": "8-2",
-   "h2h": "3-2",
-   "h2h_place": null,
-   "of": 29,
-   "streak": "W3",
-   "ppg": 31.2,
-   "ppg_place": 23,
-   "papg": 20.8,
-   "papg_place": 13,
-   "ranked_wins": 2,
-   "class_rank": 109,
-   "trophies": [
-    "2029 American Champion"
-   ],
-   "joke": "",
-   "best": {
-    "text": "Beat Georgia Tech, 17-10",
-    "week": "Week 8",
-    "why": [
-     "7-point game",
-     "#20 beat #10",
-     "ranked matchup",
-     "overtime"
-    ],
-    "score": 48.0,
-    "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830865525.html"
-   },
-   "next": {
-    "text": "at Wisconsin (CPU)",
-    "h2h": false,
-    "now": true,
-    "week": "Week 13",
-    "opp_record": "6-4",
-    "series": null,
-    "last": null,
-    "line": null
-   }
-  },
-  {
    "coach": "TeeWhy",
    "team": "Nebraska",
    "url": "https://bccinteractive.github.io/rsl-wire/coaches/iimyhmmout.html",
@@ -589,9 +508,9 @@
    "papg": 29.9,
    "papg_place": 29,
    "ranked_wins": 2,
-   "class_rank": 14,
+   "class_rank": 19,
    "trophies": [],
-   "joke": "TeeWhy's Nebraska ranks 29th of 29 in points allowed and 29th in yards per play allowed. Consistency is a virtue.",
+   "joke": "TeeWhy's defense allows 29.9 a game, 29th of 29, and he's still 7-3. Nebraska is just outscoring its problems.",
    "best": {
     "text": "Beat Penn State, 30-24",
     "week": "Week 1",
@@ -604,7 +523,7 @@
     "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830865899.html"
    },
    "next": {
-    "text": "at Texas A&M (KingGlizzy122131)",
+    "text": "at Texas A&M (Batman)",
     "h2h": true,
     "now": true,
     "week": "Week 13",
@@ -629,9 +548,9 @@
    "papg": 15.4,
    "papg_place": 3,
    "ranked_wins": 2,
-   "class_rank": 27,
+   "class_rank": 31,
    "trophies": [],
-   "joke": "YMF's Miami allows the 3rd-fewest points among the 29 coaches and ranks dead last in total yards. Defense: yes. Offense: pending.",
+   "joke": "",
    "best": {
     "text": "Beat BYU, 28-25",
     "week": "Week 10",
@@ -655,6 +574,85 @@
    }
   },
   {
+   "coach": "rondurg",
+   "team": "TCU",
+   "url": "https://bccinteractive.github.io/rsl-wire/coaches/rondurg9.html",
+   "rank": 10,
+   "record": "8-2",
+   "h2h": "2-2",
+   "h2h_place": null,
+   "of": 29,
+   "streak": "W3",
+   "ppg": 31.2,
+   "ppg_place": 23,
+   "papg": 20.8,
+   "papg_place": 13,
+   "ranked_wins": 2,
+   "class_rank": 114,
+   "trophies": [
+    "2029 American Champion"
+   ],
+   "joke": "rondurg's recruiting class is ranked 114th and he's 8-2. Somebody check the recruiting rankings for a typo.",
+   "best": {
+    "text": "Beat Georgia Tech, 17-10",
+    "week": "Week 8",
+    "why": [
+     "7-point game",
+     "#20 beat #10",
+     "ranked matchup",
+     "overtime"
+    ],
+    "score": 48.0,
+    "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830865525.html"
+   },
+   "next": {
+    "text": "at Wisconsin (CPU)",
+    "h2h": false,
+    "now": true,
+    "week": "Week 13",
+    "opp_record": "6-4",
+    "series": null,
+    "last": null,
+    "line": null
+   }
+  },
+  {
+   "coach": "Puff",
+   "team": "Georgia Tech",
+   "url": "https://bccinteractive.github.io/rsl-wire/coaches/puff0nh3rb.html",
+   "rank": 9,
+   "record": "9-1",
+   "h2h": "1-1",
+   "h2h_place": null,
+   "of": 29,
+   "streak": "W4",
+   "ppg": 33.0,
+   "ppg_place": 18,
+   "papg": 18.9,
+   "papg_place": 8,
+   "ranked_wins": 0,
+   "class_rank": 33,
+   "trophies": [],
+   "joke": "Puff is 9-1 with Georgia Tech 29th of 29 in takeaways at 0.9 a game. Winning by simply not giving it away.",
+   "best": {
+    "text": "Beat Oregon, 31-20",
+    "week": "Week 7",
+    "why": [],
+    "score": 10,
+    "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830865469.html"
+   },
+   "next": {
+    "text": "at #12 Ole Miss (lbguru)",
+    "h2h": true,
+    "now": true,
+    "week": "Week 13",
+    "opp_record": "9-1",
+    "series": null,
+    "last": null,
+    "line": "Ole Miss -11.5"
+   }
+  },
+  {
    "coach": "Cooke",
    "team": "Penn State",
    "url": "https://bccinteractive.github.io/rsl-wire/coaches/ekofying.html",
@@ -669,7 +667,7 @@
    "papg": 20.5,
    "papg_place": 11,
    "ranked_wins": 1,
-   "class_rank": 34,
+   "class_rank": 14,
    "trophies": [],
    "joke": "",
    "best": {
@@ -694,42 +692,6 @@
    }
   },
   {
-   "coach": "MastaDon",
-   "team": "Oregon",
-   "url": "https://bccinteractive.github.io/rsl-wire/coaches/mastadon-36.html",
-   "rank": null,
-   "record": "7-3",
-   "h2h": "2-3",
-   "h2h_place": null,
-   "of": 29,
-   "streak": "W2",
-   "ppg": 30.7,
-   "ppg_place": 25,
-   "papg": 22.5,
-   "papg_place": 18,
-   "ranked_wins": 0,
-   "class_rank": 75,
-   "trophies": [],
-   "joke": "",
-   "best": {
-    "text": "Beat UCLA, 48-24",
-    "week": "Week 9",
-    "why": [],
-    "score": 0,
-    "url": null
-   },
-   "next": {
-    "text": "at Florida (Eliass)",
-    "h2h": true,
-    "now": true,
-    "week": "Week 13",
-    "opp_record": "6-4",
-    "series": null,
-    "last": null,
-    "line": "Oregon -1.5"
-   }
-  },
-  {
    "coach": "Jefe",
    "team": "Arizona State",
    "url": "https://bccinteractive.github.io/rsl-wire/coaches/jefepollo14.html",
@@ -744,9 +706,9 @@
    "papg": 22.2,
    "papg_place": 17,
    "ranked_wins": 0,
-   "class_rank": 18,
+   "class_rank": 22,
    "trophies": [],
-   "joke": "Jefe is 2-4 against other coaches, and Arizona State is 29th in 2nd half scoring margin at -1.6. The second half is not his friend.",
+   "joke": "",
    "best": {
     "text": "Beat Oregon, 35-21",
     "week": "Week 1",
@@ -780,7 +742,7 @@
    "papg": 23.4,
    "papg_place": 20,
    "ranked_wins": 1,
-   "class_rank": 66,
+   "class_rank": 55,
    "trophies": [],
    "joke": "",
    "best": {
@@ -805,43 +767,42 @@
    }
   },
   {
-   "coach": "Sergio",
-   "team": "Clemson",
-   "url": "https://bccinteractive.github.io/rsl-wire/coaches/tribalfever8213.html",
-   "rank": 17,
-   "record": "7-3",
+   "coach": "Eliass",
+   "team": "Florida",
+   "url": "https://bccinteractive.github.io/rsl-wire/coaches/skullmaster51.html",
+   "rank": null,
+   "record": "6-4",
    "h2h": "1-2",
    "h2h_place": null,
    "of": 29,
-   "streak": "W5",
-   "ppg": 32.0,
-   "ppg_place": 20,
-   "papg": 22.9,
-   "papg_place": 19,
-   "ranked_wins": 0,
-   "class_rank": 138,
+   "streak": "W1",
+   "ppg": 35.4,
+   "ppg_place": 16,
+   "papg": 23.6,
+   "papg_place": 21,
+   "ranked_wins": 1,
+   "class_rank": 24,
    "trophies": [],
    "joke": "",
    "best": {
-    "text": "Beat Texas A&M, 37-34",
-    "week": "Week 7",
+    "text": "Beat Ole Miss, 19-14",
+    "week": "Week 9",
     "why": [
-     "3-point game",
-     "overtime",
-     "came back from 10 down"
+     "unranked beat #11",
+     "5-point game"
     ],
-    "score": 38,
-    "url": null
+    "score": 41,
+    "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830865671.html"
    },
    "next": {
-    "text": "vs #2 Texas (Woo)",
+    "text": "vs Oregon (MastaDon)",
     "h2h": true,
     "now": true,
     "week": "Week 13",
-    "opp_record": "9-1",
+    "opp_record": "7-3",
     "series": null,
     "last": null,
-    "line": "Texas -7.5"
+    "line": "Oregon -1.5"
    }
   },
   {
@@ -885,39 +846,36 @@
    }
   },
   {
-   "coach": "Eliass",
-   "team": "Florida",
-   "url": "https://bccinteractive.github.io/rsl-wire/coaches/skullmaster51.html",
+   "coach": "MastaDon",
+   "team": "Oregon",
+   "url": "https://bccinteractive.github.io/rsl-wire/coaches/mastadon-36.html",
    "rank": null,
-   "record": "6-4",
+   "record": "7-3",
    "h2h": "1-3",
    "h2h_place": null,
    "of": 29,
-   "streak": "W1",
-   "ppg": 35.4,
-   "ppg_place": 16,
-   "papg": 23.6,
-   "papg_place": 21,
-   "ranked_wins": 1,
-   "class_rank": 23,
+   "streak": "W2",
+   "ppg": 30.7,
+   "ppg_place": 25,
+   "papg": 22.5,
+   "papg_place": 18,
+   "ranked_wins": 0,
+   "class_rank": 82,
    "trophies": [],
    "joke": "",
    "best": {
-    "text": "Beat Ole Miss, 19-14",
-    "week": "Week 9",
-    "why": [
-     "unranked beat #11",
-     "5-point game"
-    ],
-    "score": 41,
-    "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830865671.html"
+    "text": "Beat Wisconsin, 45-27",
+    "week": "Week 11",
+    "why": [],
+    "score": 3,
+    "url": "https://bccinteractive.github.io/rsl-wire/recaps/2030/830865630.html"
    },
    "next": {
-    "text": "vs Oregon (MastaDon)",
+    "text": "at Florida (Eliass)",
     "h2h": true,
     "now": true,
     "week": "Week 13",
-    "opp_record": "7-3",
+    "opp_record": "6-4",
     "series": null,
     "last": null,
     "line": "Oregon -1.5"
@@ -940,7 +898,7 @@
    "ranked_wins": 1,
    "class_rank": 6,
    "trophies": [],
-   "joke": "Saahh's Oklahoma has 3 yards of penalties a game, best of the 29 coaches, and 3 losses anyway. Clean and unlucky.",
+   "joke": "",
    "best": {
     "text": "Beat Alabama, 34-17",
     "week": "Week 12",
@@ -959,44 +917,6 @@
     "series": null,
     "last": null,
     "line": "Oklahoma -1.5"
-   }
-  },
-  {
-   "coach": "Mook",
-   "team": "UCLA",
-   "url": "https://bccinteractive.github.io/rsl-wire/coaches/mookbryant.html",
-   "rank": null,
-   "record": "5-5",
-   "h2h": "1-4",
-   "h2h_place": null,
-   "of": 29,
-   "streak": "L4",
-   "ppg": 26.6,
-   "ppg_place": 29,
-   "papg": 28.8,
-   "papg_place": 27,
-   "ranked_wins": 0,
-   "class_rank": 13,
-   "trophies": [],
-   "joke": "Mook's UCLA is 29th of 29 in yards per play and has lost 4 straight. At least the consistency is elite.",
-   "best": {
-    "text": "Beat Florida, 42-21",
-    "week": "Week 8",
-    "why": [
-     "came back from 7 down"
-    ],
-    "score": 7,
-    "url": null
-   },
-   "next": {
-    "text": "vs #19 USC (Quan)",
-    "h2h": true,
-    "now": true,
-    "week": "Week 13",
-    "opp_record": "7-3",
-    "series": null,
-    "last": null,
-    "line": "USC -14.5"
    }
   },
   {
@@ -1036,6 +956,36 @@
    }
   },
   {
+   "coach": "Batman",
+   "team": "Texas A&M",
+   "url": "https://bccinteractive.github.io/rsl-wire/coaches/kingglizzy122131.html",
+   "rank": null,
+   "record": "6-4",
+   "h2h": "0-0",
+   "h2h_place": null,
+   "of": 29,
+   "streak": "L1",
+   "ppg": 30.0,
+   "ppg_place": 26,
+   "papg": 25.4,
+   "papg_place": 24,
+   "ranked_wins": 0,
+   "class_rank": 128,
+   "trophies": [],
+   "joke": "",
+   "best": null,
+   "next": {
+    "text": "vs #25 Nebraska (TeeWhy)",
+    "h2h": true,
+    "now": true,
+    "week": "Week 13",
+    "opp_record": "7-3",
+    "series": null,
+    "last": null,
+    "line": "Texas A&M -10.5"
+   }
+  },
+  {
    "coach": "CoachK",
    "team": "BYU",
    "url": "https://bccinteractive.github.io/rsl-wire/coaches/coachk1376.html",
@@ -1050,9 +1000,9 @@
    "papg": 26.6,
    "papg_place": 25,
    "ranked_wins": 0,
-   "class_rank": 45,
+   "class_rank": 47,
    "trophies": [],
-   "joke": "CoachK is 0-5 against other coaches with 4 straight losses, but BYU is 2nd in penalty yards. Polite, disciplined and winless.",
+   "joke": "CoachK is 0-5 against other coaches and has lost 4 straight. Even the schedule feels bad about it.",
    "best": null,
    "next": {
     "text": "at #3 Tennessee (hibbs)",
@@ -1066,33 +1016,33 @@
    }
   },
   {
-   "coach": "KingGlizzy122131",
-   "team": "Texas A&M",
-   "url": "https://bccinteractive.github.io/rsl-wire/coaches/kingglizzy122131.html",
+   "coach": "Mook",
+   "team": "UCLA",
+   "url": "https://bccinteractive.github.io/rsl-wire/coaches/mookbryant.html",
    "rank": null,
-   "record": "6-4",
-   "h2h": "0-3",
+   "record": "5-5",
+   "h2h": "0-0",
    "h2h_place": null,
    "of": 29,
-   "streak": "L1",
-   "ppg": 30.0,
-   "ppg_place": 26,
-   "papg": 25.4,
-   "papg_place": 24,
+   "streak": "L4",
+   "ppg": 26.6,
+   "ppg_place": 29,
+   "papg": 28.8,
+   "papg_place": 27,
    "ranked_wins": 0,
-   "class_rank": 128,
+   "class_rank": 18,
    "trophies": [],
-   "joke": "KingGlizzy122131's Texas A&M is 2nd of 29 in rushing and 0-3 against coaches. Lots of yards, zero signatures on a win.",
+   "joke": "",
    "best": null,
    "next": {
-    "text": "vs #25 Nebraska (TeeWhy)",
+    "text": "vs #19 USC (Quan)",
     "h2h": true,
     "now": true,
     "week": "Week 13",
     "opp_record": "7-3",
     "series": null,
     "last": null,
-    "line": "Texas A&M -10.5"
+    "line": "USC -14.5"
    }
   },
   {
@@ -1110,9 +1060,9 @@
    "papg": 27.2,
    "papg_place": 26,
    "ranked_wins": 0,
-   "class_rank": 10,
+   "class_rank": 11,
    "trophies": [],
-   "joke": "russ's Auburn is 4th in passing and 29th in rushing. The ground game has been reported missing at 59 yards a game.",
+   "joke": "russ is 0-3 against other coaches and 29th of 29 in rushing at 59 a game. Auburn's running game is in witness protection.",
    "best": null,
    "next": {
     "text": "vs #14 Oklahoma (Saahh)",
@@ -1123,6 +1073,36 @@
     "series": null,
     "last": null,
     "line": "Oklahoma -1.5"
+   }
+  },
+  {
+   "coach": "Sergio",
+   "team": "Clemson",
+   "url": "https://bccinteractive.github.io/rsl-wire/coaches/tribalfever8213.html",
+   "rank": 17,
+   "record": "7-3",
+   "h2h": "0-2",
+   "h2h_place": null,
+   "of": 29,
+   "streak": "W5",
+   "ppg": 32.0,
+   "ppg_place": 20,
+   "papg": 22.9,
+   "papg_place": 19,
+   "ranked_wins": 0,
+   "class_rank": 138,
+   "trophies": [],
+   "joke": "Sergio has won 5 straight, yet he's 0-2 against other coaches. Perfect against the computer, though.",
+   "best": null,
+   "next": {
+    "text": "vs #2 Texas (Woo)",
+    "h2h": true,
+    "now": true,
+    "week": "Week 13",
+    "opp_record": "9-1",
+    "series": null,
+    "last": null,
+    "line": "Texas -7.5"
    }
   }
  ]
